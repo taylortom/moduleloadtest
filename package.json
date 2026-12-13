@@ -16,6 +16,6 @@
     "adapt-authoring-logger": "git+https://github.com/adapt-security/adapt-authoring-logger.git",
     "adapt-authoring-server": "git+https://github.com/adapt-security/adapt-authoring-server.git",
     "fs-extra": "8.1.0",
-    "glob": "7.1.6"
+    "glob": "14.0.6"
   }
 }
